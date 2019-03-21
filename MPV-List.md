@@ -14,10 +14,13 @@ PinValley, a Pinterest clone, is a social media application that allows users to
 * Logged in users can create pins
 * Logged in users can create boards
 ### 5. Details on boards and pins (04/08/2019, 2 days)
-* Pins can be opened, rendering picture, title, description, website_url
+#### Pins (04/07/2019, 1 day)
+* Pins can be opened, rendering picture, title, description and website_url
 * Pins can be edited
-* Boards can be opened up, showing every pins in that board
 * Pins can be saved in other boards
+#### Boards (04/08/2019, 1 day)
+* Boards can be opened up, showing every pins in that board
+* Boards render title, number of pins and description
 * Boards can be edited
 * Boards have create new pins
 ### 6. Follows (04/09/2019, 1 day)
