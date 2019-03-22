@@ -1,7 +1,8 @@
 # Sample State
-{
-  entities: {
-    pins: {
+<pre>
+{  
+  entities: {  
+    pins: {  
       1: {
         id: 1,
         imageUrl: "https://i.pinimg.com/originals/02/78/ae/0278ae472a6c6d7819023f49b7d6535b.jpg",
@@ -79,3 +80,4 @@
   },
   session: { currentUserId: 25 }
 }
+</pre>
