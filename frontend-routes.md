@@ -23,11 +23,11 @@ The following routes, defined in App, will render components between `NavBar` an
 * `/pin/:pinId`
   * PinShow
 * `/pin/:pinId/edit`
-  *PinForm
+  * PinForm
 * `/board/new`
   * BoardForm
 * `/board/:boardId`
   * BoardShow
-    *PinIndexItem
+    * PinIndexItem
 * `/board/:boardId/edit`
-  *BoardForm
+  * BoardForm
