@@ -16,18 +16,6 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## pins
-
-| column name  | datatype  | details  |
-| :------------- |:-------------:| :-----|
-| id | integer | not null, primary key |
-| image_url | string | not null |
-| website | string | optional |
-| title | string | optional |
-| author_id | integer |  not null, indexed |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
 
 ## boards
 
@@ -41,7 +29,21 @@
 | updated_at | datetime | not null |
 
 
+## pins
+
+| column name  | datatype  | details  |
+| :------------- |:-------------:| :-----|
+| id | integer | not null, primary key |
+| image_url | string | not null |
+| website | string | optional |
+| title | string | optional |
+| author_id | integer |  not null, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+
 ## pins_boards (join table)
+
 | column name  | datatype  | details  |
 | :------------- |:-------------:| :-----|
 | id | integer | not null, primary key |
@@ -63,7 +65,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+
 ## comments (BONUS)
+
 | column name  | datatype  | details  |
 | :------------- |:-------------:| :-----|
 | id | integer | not null, primary key |
