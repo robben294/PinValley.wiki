@@ -9,6 +9,10 @@
 | username | string |   not null, indexed |
 | password_digest | string |  not null  |
 | session_token | string | not null, indexed, unique |
+| firstname | string |  not null  |
+| lastname | string |  not null  |
+| location | string | optional |
+| about_me | string | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -20,9 +24,7 @@
 | image_url | string | not null |
 | website | string | optional |
 | title | string | optional |
-| description | string | optional |
 | author_id | integer |  not null, indexed |
-| board_id | integer |  not null, indexed  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -39,15 +41,25 @@
 | updated_at | datetime | not null |
 
 
-## follows (BONUS)
+## pins_boards (join table)
+| column name  | datatype  | details  |
+| :------------- |:-------------:| :-----|
+| id | integer | not null, primary key |
+| pin_id | integer | not null, foreign key, indexed |
+| board_id | integer |  not null, foreign key, indexed  |
+| description | string | optional |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+
+## follows
 
 | column name  | datatype  | details  |
 | :------------- |:-------------:| :-----|
 | id | integer | not null, primary key |
-| user_follower_id | integer |  not null, indexed  |
-| followed_user_id | integer |  not null, indexed  |
-| board_follower_id | integer |  not null, indexed  |
-| followed_board_id | integer |  not null, indexed  |
+| user_id | integer |  not null, indexed  |
+| following_id | integer |  not null, indexed  |
+| following_type | integer |  not null, "user" or "board"  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
