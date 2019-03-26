@@ -32,21 +32,22 @@
 | column name  | datatype  | details  |
 | :------------- |:-------------:| :-----|
 | id | integer | not null, primary key |
-| board_name | string |  not null  |
+| title | string |  not null  |
 | description | string |  optional  |
-| author_id | integer |  not null, indexed |
-| follower_id | integer | optional |
+| creator_id | integer |  not null, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 
-## user_follows (BONUS)
+## follows (BONUS)
 
 | column name  | datatype  | details  |
 | :------------- |:-------------:| :-----|
 | id | integer | not null, primary key |
-| follower_id | integer |  not null, indexed  |
+| user_follower_id | integer |  not null, indexed  |
 | followed_user_id | integer |  not null, indexed  |
+| board_follower_id | integer |  not null, indexed  |
+| followed_board_id | integer |  not null, indexed  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
