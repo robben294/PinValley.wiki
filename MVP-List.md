@@ -1,4 +1,4 @@
-# MPV List
+# MVP List
 PinValley, a Pinterest clone, is a social media application that allows users to share, discover and collect information mainly through images.
 
 ### 1. Hosting on Heroku (03/26/2019)
