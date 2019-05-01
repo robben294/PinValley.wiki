@@ -54,14 +54,23 @@
 | updated_at | datetime | not null |
 
 
-## follows
+## user_follows
 
 | column name  | datatype  | details  |
 | :------------- |:-------------:| :-----|
 | id | integer | not null, primary key |
 | user_id | integer |  not null, indexed  |
 | following_id | integer |  not null, indexed  |
-| following_type | string |  not null, "user" or "board"  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+## board_follows
+
+| column name  | datatype  | details  |
+| :------------- |:-------------:| :-----|
+| id | integer | not null, primary key |
+| user_id | integer |  not null, indexed  |
+| following_id | integer |  not null, indexed  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
